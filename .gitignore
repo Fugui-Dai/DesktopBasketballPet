@@ -1,0 +1,66 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Test files, AI agent notes & caches (excluded from GitHub push)
+tests/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+.agents/
+.claude/
+.gemini/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / PyInstaller outputs
+build/
+dist/
+*.spec
+*.exe
+*.manifest
+*.egg-info/
+uv.lock
+
+# Runtime user state & backups (never commit desktop snapshot)
+icon_backup.json
+icon_backup.tmp
+icon_visibility.lock
+*.tmp
+*.bak
+*.log
+
+# Custom user media assets (avoid accidentally pushing copyrighted GIF/BGM)
+assets/*.gif
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.webp
+assets/*.ico
+assets/*.mp3
+assets/*.wav
+assets/*.ogg
+assets/*.m4a
+assets/frames/*
+!assets/README.txt
+
+# Environment & IDE / OS metadata
+.env
+.python-version
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
